@@ -1,0 +1,9 @@
+opencv-python
+face-recognition
+streamlit
+pandas
+numpy<2.0.0
+scipy
+dlib
+pickle-mixin
+plotly
